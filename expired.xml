@@ -1,5 +1,10 @@
 <?xml version='1.0' encoding='utf-8'?>
-<expirations generated="2026-12-22T00:22:09.099299+00:00">
+<expirations generated="2026-12-22T00:37:10.746585+00:00">
+  <expiration>
+    <title>Prime: 7-ft LORRYTE 448-LED Cascading Twinkle Lights w/ Remote &amp; Voice Control $13 + Free S&amp;H</title>
+    <expired>true</expired>
+    <rating>32</rating>
+  </expiration>
   <expiration>
     <title>48-Ct 3.29oz. Orville Redenbacher's Movie Theater Butter Popcorn Bags $8.30</title>
     <expired>true</expired>
@@ -9,6 +14,11 @@
     <title>xTool M2 10W Standalone Laser Cutter &amp; Engraver $469 + Free S&amp;H</title>
     <expired>true</expired>
     <rating>45</rating>
+  </expiration>
+  <expiration>
+    <title>Select Amazon Accts: 4-Pk 8.5oz. Triscuit Whole Grain Wheat Crackers (variety) $7.75 w/ S&amp;S</title>
+    <expired>true</expired>
+    <rating>47</rating>
   </expiration>
   <expiration>
     <title>INIU 10,000mAh 3-in-1 Portable Wall Charger / Power Bank w/ 45W USB-C Cable $16.80</title>
@@ -246,34 +256,44 @@
     <rating>27</rating>
   </expiration>
   <expiration>
-    <title>Rosewill 1800W Induction Cooktop Burner w/ 10" 3.5-Qt Pot $50 + Free S&amp;H</title>
-    <expired>true</expired>
-    <rating>37</rating>
+    <title>2-Pc Boys' Beanie &amp; Gloves Set: The Grinch, Sonic, The Mandalorian, &amp; More from $4 + Free Pickup</title>
+    <expired>false</expired>
+    <rating>23</rating>
   </expiration>
   <expiration>
-    <title>Apple MacBook Pro (Late 2026): 14" PROLED XDR 120Hz, M5 Pro, 48GB RAM, 1TB SSD $3300 + Free Pickup</title>
+    <title>RYOBI ONE+ 18V 1-Gal Wet/Dry Vacuum (Tool Only) + 2x LINK Wall 2-in-1 Endcaps $50 + Free S&amp;H</title>
     <expired>false</expired>
     <rating>25</rating>
   </expiration>
   <expiration>
     <title>Cotopaxi Men's Repleto 650 Fill Power Down Puffer Jacket (2 Colors) $52.50 + Free S&amp;H on $89+</title>
     <expired>false</expired>
-    <rating>31</rating>
+    <rating>34</rating>
   </expiration>
   <expiration>
-    <title>Energy Connoisseur CR-10 4.5" Surround Speakers (Pair) $89 + Free S&amp;H</title>
+    <title>2-Pc WORKPRO Auger Spiral Drill Bit Set (1.6"x9" &amp; 3"x12") $10</title>
     <expired>false</expired>
-    <rating>18</rating>
-  </expiration>
-  <expiration>
-    <title>RYOBI ONE+ 18V 1-Gal Wet/Dry Vacuum (Tool Only) + 2x LINK Wall 2-in-1 Endcaps $50 + Free S&amp;H</title>
-    <expired>false</expired>
-    <rating>23</rating>
+    <rating>17</rating>
   </expiration>
   <expiration>
     <title>Super Mario RPG (Switch) $36.40 or Less + Free S&amp;H</title>
     <expired>false</expired>
     <rating>25</rating>
+  </expiration>
+  <expiration>
+    <title>Apple MacBook Pro (Late 2026): 14" PROLED XDR 120Hz, M5 Pro, 48GB RAM, 1TB SSD $3300 + Free Pickup</title>
+    <expired>false</expired>
+    <rating>27</rating>
+  </expiration>
+  <expiration>
+    <title>Sam's Club Members: $100 (4 x $25) Taco Bell Multi-Pack eGift Cards $80 (Email Delivery)</title>
+    <expired>false</expired>
+    <rating>24</rating>
+  </expiration>
+  <expiration>
+    <title>Energy Connoisseur CR-10 4.5" Surround Speakers (Pair) $89 + Free S&amp;H</title>
+    <expired>false</expired>
+    <rating>19</rating>
   </expiration>
   <expiration>
     <title>LEGO Technic Mighty Machines Mystery Box Building Toy (1 LEGO Vehicle) $3.50 + Free Pickup</title>
@@ -286,9 +306,29 @@
     <rating>21</rating>
   </expiration>
   <expiration>
-    <title>2-Pc Boys' Beanie &amp; Gloves Set: The Grinch, Sonic, The Mandalorian, &amp; More from $4 + Free Pickup</title>
+    <title>MINGFIX Magnetic Eyeglasses Repair Kit w/ Screws &amp; Case $4.50</title>
     <expired>false</expired>
-    <rating>20</rating>
+    <rating>22</rating>
+  </expiration>
+  <expiration>
+    <title>Select Accs: 6-Pk 15-Oz Jif Peanut Butter &amp; Chocolate Flavored Spread $7.95 &amp; More w/ S&amp;S</title>
+    <expired>false</expired>
+    <rating>27</rating>
+  </expiration>
+  <expiration>
+    <title>Crayola Animated Dual-Screen LED Drawing Glow Board $10</title>
+    <expired>false</expired>
+    <rating>27</rating>
+  </expiration>
+  <expiration>
+    <title>2-Pk Saker 1" x 11.5' Retractable Ratchet Straps $22 + Free S&amp;H</title>
+    <expired>false</expired>
+    <rating>18</rating>
+  </expiration>
+  <expiration>
+    <title>Select Accs: 90-Ct Sports Research Triple Strength Omega-3 Fish Oil Softgels $17.30 &amp; More w/ S&amp;S</title>
+    <expired>false</expired>
+    <rating>21</rating>
   </expiration>
   <expiration>
     <title>Shake Shack Holiday Gift Card In-Store Offer Buy $25 Gift Card, Get $5 Voucher (Valid Thru 12/25)</title>
@@ -298,52 +338,7 @@
   <expiration>
     <title>Apple AirPods Pro 3 Wireless Earbuds w/ ANC $150 + Free S&amp;H</title>
     <expired>false</expired>
-    <rating>41</rating>
-  </expiration>
-  <expiration>
-    <title>2-Pk Saker 1" x 11.5' Retractable Ratchet Straps $22 + Free S&amp;H</title>
-    <expired>false</expired>
-    <rating>18</rating>
-  </expiration>
-  <expiration>
-    <title>Select Accs: 6-Pk 15-Oz Jif Peanut Butter &amp; Chocolate Flavored Spread $7.95 &amp; More w/ S&amp;S</title>
-    <expired>false</expired>
-    <rating>25</rating>
-  </expiration>
-  <expiration>
-    <title>Crayola Animated Dual-Screen LED Drawing Glow Board $10</title>
-    <expired>false</expired>
-    <rating>27</rating>
-  </expiration>
-  <expiration>
-    <title>Select Accs: 90-Ct Sports Research Triple Strength Omega-3 Fish Oil Softgels $17.30 &amp; More w/ S&amp;S</title>
-    <expired>false</expired>
-    <rating>20</rating>
-  </expiration>
-  <expiration>
-    <title>MINGFIX Magnetic Eyeglasses Repair Kit w/ Screws &amp; Case $4.50</title>
-    <expired>false</expired>
-    <rating>22</rating>
-  </expiration>
-  <expiration>
-    <title>Scarlet Darkness Women's Mesh Maxi Dress w/ Ruched Waist $16 + Free S&amp;H</title>
-    <expired>false</expired>
-    <rating>24</rating>
-  </expiration>
-  <expiration>
-    <title>$100 Microsoft Xbox eGift Card (Email Delivery) $85</title>
-    <expired>false</expired>
-    <rating>36</rating>
-  </expiration>
-  <expiration>
-    <title>Jamo Speakers: 2x S 809 + 2x S 803 + 2x S 8 ATM + S 81 + S 810 $379 + Free S&amp;H</title>
-    <expired>false</expired>
-    <rating>148</rating>
-  </expiration>
-  <expiration>
-    <title>GOOLOO A3 12V 3000A Portable Jump Starter &amp; Air Compressor (Red) $49.60 + Free S&amp;H</title>
-    <expired>false</expired>
-    <rating>28</rating>
+    <rating>44</rating>
   </expiration>
   <expiration>
     <title>3.26" CVLIFE VG10 Damascus Folding Pocket Knife w/ Clip (Natural) $22.25 + Free S&amp;H</title>
@@ -351,24 +346,14 @@
     <rating>44</rating>
   </expiration>
   <expiration>
-    <title>12V Milwaukee M12 2Ah Li-Ion Compact Battery &amp; Charger Kit + M12 Inflator $99 + Free S&amp;H</title>
+    <title>Scarlet Darkness Women's Mesh Maxi Dress w/ Ruched Waist $16 + Free S&amp;H</title>
     <expired>false</expired>
-    <rating>42</rating>
+    <rating>25</rating>
   </expiration>
   <expiration>
-    <title>Select Accounts: 16-Oz Amazon Grocery Navy Beans $0.80 w/ S&amp;S</title>
+    <title>Jamo Speakers: 2x S 809 + 2x S 803 + 2x S 8 ATM + S 81 + S 810 $379 + Free S&amp;H</title>
     <expired>false</expired>
-    <rating>30</rating>
-  </expiration>
-  <expiration>
-    <title>Soungarden: Badmotorfinger (Vinyl) w MP3 AutoRip $19.60</title>
-    <expired>false</expired>
-    <rating>26</rating>
-  </expiration>
-  <expiration>
-    <title>Apple MacBook Air Laptop w/ M5 Chip (2026): 13.6", 16GB RAM, 512GB SSD $999 &amp; More + Free S&amp;H</title>
-    <expired>false</expired>
-    <rating>280</rating>
+    <rating>151</rating>
   </expiration>
   <expiration>
     <title>7.5" WORX Corded Electric Lawn Edger $40 + Free S&amp;H</title>
@@ -376,19 +361,49 @@
     <rating>32</rating>
   </expiration>
   <expiration>
-    <title>Samsonite 24" Omni 2 Hardside Expandable Spinner Wheel Luggage (Teal) $65 &amp; More + Free S&amp;H w/ Prime</title>
+    <title>Apple MacBook Air Laptop w/ M5 Chip (2026): 13.6", 16GB RAM, 512GB SSD $999 &amp; More + Free S&amp;H</title>
     <expired>false</expired>
-    <rating>225</rating>
+    <rating>285</rating>
   </expiration>
   <expiration>
-    <title>adidas Men's Response Runner Shoes (Core Black / Cloud White / Cloud White) $22.40 [Limited Sizes] + Free S&amp;H</title>
+    <title>Soungarden: Badmotorfinger (Vinyl) w MP3 AutoRip $19.60</title>
     <expired>false</expired>
-    <rating>18</rating>
+    <rating>26</rating>
+  </expiration>
+  <expiration>
+    <title>12V Milwaukee M12 2Ah Li-Ion Compact Battery &amp; Charger Kit + M12 Inflator $99 + Free S&amp;H</title>
+    <expired>false</expired>
+    <rating>42</rating>
+  </expiration>
+  <expiration>
+    <title>$100 Microsoft Xbox eGift Card (Email Delivery) $85</title>
+    <expired>false</expired>
+    <rating>37</rating>
+  </expiration>
+  <expiration>
+    <title>Select Accounts: 16-Oz Amazon Grocery Navy Beans $0.80 w/ S&amp;S</title>
+    <expired>false</expired>
+    <rating>30</rating>
+  </expiration>
+  <expiration>
+    <title>GOOLOO A3 12V 3000A Portable Jump Starter &amp; Air Compressor (Red) $49.60 + Free S&amp;H</title>
+    <expired>false</expired>
+    <rating>28</rating>
   </expiration>
   <expiration>
     <title>AMC Theatres Movie Experience for 2: 2x Movie Tickets &amp; 1x Regular Popcorn from $18.65</title>
     <expired>false</expired>
     <rating>129</rating>
+  </expiration>
+  <expiration>
+    <title>Select Home Depot Stores: HOME-FLEX Stainless Steel Tubing Cutter (1/2" - 1") $10.50 (In-Store Only)</title>
+    <expired>false</expired>
+    <rating>24</rating>
+  </expiration>
+  <expiration>
+    <title>Samsonite 24" Omni 2 Hardside Expandable Spinner Wheel Luggage (Teal) $65 &amp; More + Free S&amp;H w/ Prime</title>
+    <expired>false</expired>
+    <rating>225</rating>
   </expiration>
   <expiration>
     <title>LISEN 154W 3-Port USB-C Car Charger w/ Built-In 100W Retractable Cable $18</title>
@@ -401,39 +416,19 @@
     <rating>154</rating>
   </expiration>
   <expiration>
-    <title>Select Home Depot Stores: HOME-FLEX Stainless Steel Tubing Cutter (1/2" - 1") $10.50 (In-Store Only)</title>
-    <expired>false</expired>
-    <rating>24</rating>
-  </expiration>
-  <expiration>
-    <title>Open Box: 8" Legion Go S Handheld Gaming System: Z1 Extreme, 32GB RAM, 1TB SSD from $697 (Select Stores) + Free Pickup</title>
-    <expired>false</expired>
-    <rating>54</rating>
-  </expiration>
-  <expiration>
-    <title>12-Pk 12-Oz PepsiCo Soda: Pepsi, Mountain Dew or Starry 4 for $19.40 + Free Pickup</title>
-    <expired>false</expired>
-    <rating>30</rating>
-  </expiration>
-  <expiration>
     <title>60-Pc LEGO Storage Brick Square w/ Santa Recruitment Bag Building Set (Red) $7.80 + Free Pickup</title>
     <expired>false</expired>
     <rating>28</rating>
   </expiration>
   <expiration>
-    <title>TISSOT 40mm Carson Automatic Powermatic 80 (Silver Dial) $294 &amp; More + Free S&amp;H</title>
+    <title>adidas Men's Response Runner Shoes (Core Black / Cloud White / Cloud White) $22.40 [Limited Sizes] + Free S&amp;H</title>
     <expired>false</expired>
-    <rating>34</rating>
+    <rating>18</rating>
   </expiration>
   <expiration>
-    <title>24V Max Kobalt 1/2" Brushless High-Torque Impact Wrench w/ 4Ah Battery &amp; Charger $149 + Free S&amp;H</title>
+    <title>Open Box: 8" Legion Go S Handheld Gaming System: Z1 Extreme, 32GB RAM, 1TB SSD from $697 (Select Stores) + Free Pickup</title>
     <expired>false</expired>
-    <rating>32</rating>
-  </expiration>
-  <expiration>
-    <title>Select Craftsman Items (2-Pk Tape Measure or Pliers, 8-Pc Screwdriver Set) 4 for $51 + Free S&amp;H</title>
-    <expired>false</expired>
-    <rating>19</rating>
+    <rating>55</rating>
   </expiration>
   <expiration>
     <title>New Balance x 47 Brand Core Clean Up Cap (2 Colors) $10 + Free S&amp;H</title>
@@ -441,9 +436,14 @@
     <rating>21</rating>
   </expiration>
   <expiration>
-    <title>Orient Contemporary Stretto 38mm Sapphire Crystal Automatic Watch (3 Colors) from $238 + Free S&amp;H</title>
+    <title>12-Pk 12-Oz PepsiCo Soda: Pepsi, Mountain Dew or Starry 4 for $19.40 + Free Pickup</title>
     <expired>false</expired>
-    <rating>27</rating>
+    <rating>31</rating>
+  </expiration>
+  <expiration>
+    <title>TISSOT 40mm Carson Automatic Powermatic 80 (Silver Dial) $294 &amp; More + Free S&amp;H</title>
+    <expired>false</expired>
+    <rating>34</rating>
   </expiration>
   <expiration>
     <title>Uniqlo Winter Essentials Sale: Unisex Hybrid Down Parka, Men's Seamless Down Parka $130 &amp; More + Free S&amp;H</title>
@@ -451,9 +451,19 @@
     <rating>29</rating>
   </expiration>
   <expiration>
-    <title>FUJIFILM Instax Mini Evo Cinema Hybrid Instant Camera w/ Film Starter Pack $300 + Free S&amp;H</title>
+    <title>24V Max Kobalt 1/2" Brushless High-Torque Impact Wrench w/ 4Ah Battery &amp; Charger $149 + Free S&amp;H</title>
     <expired>false</expired>
     <rating>32</rating>
+  </expiration>
+  <expiration>
+    <title>Orient Contemporary Stretto 38mm Sapphire Crystal Automatic Watch (3 Colors) from $238 + Free S&amp;H</title>
+    <expired>false</expired>
+    <rating>28</rating>
+  </expiration>
+  <expiration>
+    <title>Select Craftsman Items (2-Pk Tape Measure or Pliers, 8-Pc Screwdriver Set) 4 for $51 + Free S&amp;H</title>
+    <expired>false</expired>
+    <rating>19</rating>
   </expiration>
   <expiration>
     <title>Fandango Movie Ticket Offer: Pendulum (2027) Free (up to $15)</title>
@@ -463,7 +473,7 @@
   <expiration>
     <title>77" LG C5 Series OLED evo AI 4K Smart webOS TV $1549 + Free S&amp;H</title>
     <expired>false</expired>
-    <rating>45</rating>
+    <rating>46</rating>
   </expiration>
   <expiration>
     <title>Travelzoo Members: Hilton Los Cabos Beach &amp; Golf Resort Mexico: 3-Night Stay $799 (Travel Thru June 2027)</title>
@@ -476,19 +486,9 @@
     <rating>106</rating>
   </expiration>
   <expiration>
-    <title>12-Pack 11-Oz Ensure Max Protein Creamy Strawberry Shakes (30g Protein) $15.40 &amp; More w/ S&amp;S</title>
+    <title>FUJIFILM Instax Mini Evo Cinema Hybrid Instant Camera w/ Film Starter Pack $300 + Free S&amp;H</title>
     <expired>false</expired>
-    <rating>75</rating>
-  </expiration>
-  <expiration>
-    <title>Select Accounts: 118-Oz All Free Clear Liquid Laundry Detergent $8.60 w/ S&amp;S</title>
-    <expired>false</expired>
-    <rating>67</rating>
-  </expiration>
-  <expiration>
-    <title>Prime Members: Synhonty Bronze Metal Wind Chimes (4 styles) $13 + Free S&amp;H</title>
-    <expired>false</expired>
-    <rating>34</rating>
+    <rating>32</rating>
   </expiration>
   <expiration>
     <title>55" Philips Hue Play Gradient Smart TV Light Strip (Strip Only) $70 + Free S&amp;H w/ Prime</title>
@@ -496,19 +496,19 @@
     <rating>35</rating>
   </expiration>
   <expiration>
+    <title>Select Accounts: 118-Oz All Free Clear Liquid Laundry Detergent $8.60 w/ S&amp;S</title>
+    <expired>false</expired>
+    <rating>71</rating>
+  </expiration>
+  <expiration>
     <title>ATHMILE Men's Moccasin Memory Foam Slippers $10</title>
     <expired>false</expired>
     <rating>41</rating>
   </expiration>
   <expiration>
-    <title>Starlink Mini Kit + 1-Mo Roam Unlimited + Car Adapter + $150 Cash Referral Bonus $99 + $20 Shipping (New Customers Only, 2-Month Service Required)</title>
+    <title>Prime Members: Synhonty Bronze Metal Wind Chimes (4 styles) $13 + Free S&amp;H</title>
     <expired>false</expired>
-    <rating>360</rating>
-  </expiration>
-  <expiration>
-    <title>Coostar Men's Casual Walking Shoes (4 colors) $25 + Free S&amp;H</title>
-    <expired>false</expired>
-    <rating>27</rating>
+    <rating>34</rating>
   </expiration>
   <expiration>
     <title>WOLFBOX 50A J1772 Hardwired Level 2 EV Charger w/ NEMA 14-50 Plug $249.40 + Free S&amp;H</title>
@@ -516,9 +516,9 @@
     <rating>38</rating>
   </expiration>
   <expiration>
-    <title>24-Color ZEROMX 24-Color Mini Travel Watercolor Paint Set $12</title>
+    <title>12-Pack 11-Oz Ensure Max Protein Creamy Strawberry Shakes (30g Protein) $15.40 &amp; More w/ S&amp;S</title>
     <expired>false</expired>
-    <rating>29</rating>
+    <rating>75</rating>
   </expiration>
   <expiration>
     <title>DOVOH 4D Self Leveling Green Beam Laser w/ Dual Batteries (No Tripod) $71.25 + Free S&amp;H</title>
@@ -526,14 +526,24 @@
     <rating>22</rating>
   </expiration>
   <expiration>
-    <title>Select Accounts: 90-Ct Nature's Bounty Gentle Iron 28 mg Capsules w/ Vitamin C $2.10 w/ S&amp;S</title>
+    <title>24-Color ZEROMX 24-Color Mini Travel Watercolor Paint Set $12</title>
     <expired>false</expired>
     <rating>29</rating>
   </expiration>
   <expiration>
-    <title>US Mobile Offer: 18-Months US Mobile Unlimited Premium Plan $299 (Port-In Required)</title>
+    <title>Coostar Men's Casual Walking Shoes (4 colors) $25 + Free S&amp;H</title>
     <expired>false</expired>
-    <rating>134</rating>
+    <rating>27</rating>
+  </expiration>
+  <expiration>
+    <title>Starlink Mini Kit + 1-Mo Roam Unlimited + Car Adapter + $150 Cash Referral Bonus $99 + $20 Shipping (New Customers Only, 2-Month Service Required)</title>
+    <expired>false</expired>
+    <rating>361</rating>
+  </expiration>
+  <expiration>
+    <title>2TB Apple iPad Pro 13" M4 WiFi + Cellular Tablet (Space Black) $1899 + Free S&amp;H</title>
+    <expired>false</expired>
+    <rating>47</rating>
   </expiration>
   <expiration>
     <title>26" Artgar Artificial Pine Christmas Wreath (Various) $13.30</title>
@@ -546,14 +556,14 @@
     <rating>25</rating>
   </expiration>
   <expiration>
-    <title>2TB Apple iPad Pro 13" M4 WiFi + Cellular Tablet (Space Black) $1899 + Free S&amp;H</title>
+    <title>Select Accounts: 90-Ct Nature's Bounty Gentle Iron 28 mg Capsules w/ Vitamin C $2.10 w/ S&amp;S</title>
     <expired>false</expired>
-    <rating>46</rating>
+    <rating>30</rating>
   </expiration>
   <expiration>
-    <title>SEESII S01 16W Cordless Soldering Iron Kit w/ Digital Display &amp; 4 Tips $39 + Free S&amp;H</title>
+    <title>US Mobile Offer: 18-Months US Mobile Unlimited Premium Plan $299 (Port-In Required)</title>
     <expired>false</expired>
-    <rating>55</rating>
+    <rating>134</rating>
   </expiration>
   <expiration>
     <title>LISEN Qi2.2 25W Magnetic Wireless Car Mount Charger w/ Cooling Fan $30 + Free S&amp;H</title>
@@ -561,34 +571,14 @@
     <rating>29</rating>
   </expiration>
   <expiration>
+    <title>12" MakeFit Filtered Rainfall Dual Shower Head w/ Hidden Detachable Handheld Wand $43 + Free S&amp;H</title>
+    <expired>false</expired>
+    <rating>180</rating>
+  </expiration>
+  <expiration>
     <title>2-Pk wegear 30W 2-Port USB-C/USB-A GaN Wall Chargers w/ Foldable Plug &amp; Cables $10</title>
     <expired>false</expired>
     <rating>175</rating>
-  </expiration>
-  <expiration>
-    <title>Prime: 7-ft LORRYTE 448-LED Cascading Twinkle Lights w/ Remote &amp; Voice Control $13 + Free S&amp;H</title>
-    <expired>true</expired>
-    <rating>32</rating>
-  </expiration>
-  <expiration>
-    <title>27" Samsung ViewFinity S7 4K UHD HDR10 60Hz 5ms IPS Monitor $149 + Free S&amp;H</title>
-    <expired>false</expired>
-    <rating>38</rating>
-  </expiration>
-  <expiration>
-    <title>Ultrean Travel Luggage Scale (up to 110lbs) $5</title>
-    <expired>false</expired>
-    <rating>190</rating>
-  </expiration>
-  <expiration>
-    <title>LongBay Men's Memory Foam Indoor Slippers (Various) $10</title>
-    <expired>false</expired>
-    <rating>292</rating>
-  </expiration>
-  <expiration>
-    <title>Fanttik D12 Ace 3x360° 16-Line Self-Leveling Laser Level $62.95 + Free S&amp;H</title>
-    <expired>false</expired>
-    <rating>31</rating>
   </expiration>
   <expiration>
     <title>Select Accts: 180-Ct Nature Made Vitamin D3 1000 IU Softgels Supplement $3.90 w/ S&amp;S</title>
@@ -596,24 +586,19 @@
     <rating>37</rating>
   </expiration>
   <expiration>
-    <title>3-Pc FUNNGO LED Outdoor Christmas Decorations (39" Tree, 37" Bell &amp; 29" Ornament) $50 + Free S&amp;H</title>
+    <title>Ultrean Travel Luggage Scale (up to 110lbs) $5</title>
     <expired>false</expired>
-    <rating>175</rating>
+    <rating>190</rating>
   </expiration>
   <expiration>
-    <title>Tello Mobile: Unlimited Talk, Text + 50GB of High-Speed Data $15/ Month for 3-Months (New Customers or Existing Customers w/ New Line)</title>
+    <title>27" Samsung ViewFinity S7 4K UHD HDR10 60Hz 5ms IPS Monitor $149 + Free S&amp;H</title>
     <expired>false</expired>
-    <rating>144</rating>
+    <rating>38</rating>
   </expiration>
   <expiration>
-    <title>12" MakeFit Filtered Rainfall Dual Shower Head w/ Hidden Detachable Handheld Wand $43 + Free S&amp;H</title>
+    <title>SEESII S01 16W Cordless Soldering Iron Kit w/ Digital Display &amp; 4 Tips $39 + Free S&amp;H</title>
     <expired>false</expired>
-    <rating>180</rating>
-  </expiration>
-  <expiration>
-    <title>8-Quart YETI Roadie 8 Hard Cooler (Pace Purple/Blue) $107.25 + Free S&amp;H</title>
-    <expired>false</expired>
-    <rating>300</rating>
+    <rating>55</rating>
   </expiration>
   <expiration>
     <title>Milwaukee 7.75" 6-In-1 Wire Strippers Pliers + 6" &amp; 10" Straight-Jaw Pliers Set $32 + Free S&amp;H</title>
@@ -621,19 +606,44 @@
     <rating>38</rating>
   </expiration>
   <expiration>
+    <title>Tello Mobile: Unlimited Talk, Text + 50GB of High-Speed Data $15/ Month for 3-Months (New Customers or Existing Customers w/ New Line)</title>
+    <expired>false</expired>
+    <rating>144</rating>
+  </expiration>
+  <expiration>
+    <title>Fanttik D12 Ace 3x360° 16-Line Self-Leveling Laser Level $62.95 + Free S&amp;H</title>
+    <expired>false</expired>
+    <rating>31</rating>
+  </expiration>
+  <expiration>
+    <title>LongBay Men's Memory Foam Indoor Slippers (Various) $10</title>
+    <expired>false</expired>
+    <rating>292</rating>
+  </expiration>
+  <expiration>
+    <title>3-Pc FUNNGO LED Outdoor Christmas Decorations (39" Tree, 37" Bell &amp; 29" Ornament) $50 + Free S&amp;H</title>
+    <expired>false</expired>
+    <rating>176</rating>
+  </expiration>
+  <expiration>
+    <title>8-Quart YETI Roadie 8 Hard Cooler (Pace Purple/Blue) $107.25 + Free S&amp;H</title>
+    <expired>false</expired>
+    <rating>300</rating>
+  </expiration>
+  <expiration>
     <title>20 Bar Fanttik Cafein 11 Portable Espresso Maker (135s Rapid Heating &amp; USB-C) $100 + Free S&amp;H</title>
     <expired>false</expired>
     <rating>347</rating>
   </expiration>
   <expiration>
-    <title>US Mobile: 1-Year Apple Watch Unlimited Cellular Line $39</title>
-    <expired>false</expired>
-    <rating>196</rating>
-  </expiration>
-  <expiration>
     <title>Noah &amp; Paw XXL Orthopedic Memory Foam Dog Bed (55" x 45" x 11", Dark Green) $72.20 + Free S&amp;H</title>
     <expired>false</expired>
     <rating>31</rating>
+  </expiration>
+  <expiration>
+    <title>A-Sha Hello Kitty Snacks &amp; Noodles: 30% Off: Holiday Christmas Popping Candy $2.45 &amp; More + Free Pickup</title>
+    <expired>false</expired>
+    <rating>27</rating>
   </expiration>
   <expiration>
     <title>2-Pk FYALLASO Rechargeable Hand Warmers w/ LED Display $7</title>
@@ -643,7 +653,7 @@
   <expiration>
     <title>Select Accts: 24-Pk 11.15-Oz Sanpellegrino Zero Added Sugar Blood Orange Sparkling Drink $13.20 w/ S&amp;S</title>
     <expired>false</expired>
-    <rating>49</rating>
+    <rating>51</rating>
   </expiration>
   <expiration>
     <title>Refurbished - Very Good: EcoFlow DELTA 3/DELTA 3 Plus 1024Wh Smart Extra Battery $272.70 + Free S&amp;H</title>
@@ -651,14 +661,9 @@
     <rating>66</rating>
   </expiration>
   <expiration>
-    <title>A-Sha Hello Kitty Snacks &amp; Noodles: 30% Off: Holiday Christmas Popping Candy $2.45 &amp; More + Free Pickup</title>
+    <title>US Mobile: 1-Year Apple Watch Unlimited Cellular Line $39</title>
     <expired>false</expired>
-    <rating>27</rating>
-  </expiration>
-  <expiration>
-    <title>Lenovo Legion Go S 8" Handheld Console: Ryzen Z1 Extreme, 32GB RAM, 1TB SSD $850 + Free S&amp;H</title>
-    <expired>false</expired>
-    <rating>38</rating>
+    <rating>196</rating>
   </expiration>
   <expiration>
     <title>1-Pair CAMBIVO Footless Calf Compression Sleeves (Black) $6</title>
@@ -671,9 +676,14 @@
     <rating>36</rating>
   </expiration>
   <expiration>
-    <title>Select Amazon Accts: 4-Pk 8.5oz. Triscuit Whole Grain Wheat Crackers (variety) $7.75 w/ S&amp;S</title>
-    <expired>true</expired>
-    <rating>47</rating>
+    <title>Lenovo Legion Go S 8" Handheld Console: Ryzen Z1 Extreme, 32GB RAM, 1TB SSD $850 + Free S&amp;H</title>
+    <expired>false</expired>
+    <rating>38</rating>
+  </expiration>
+  <expiration>
+    <title>$50 Google Play eGift Card (Email Delivery) + $5 Target Promotional Gift Card $50</title>
+    <expired>false</expired>
+    <rating>35</rating>
   </expiration>
   <expiration>
     <title>Select Accounts: 100-Ct 50mg Nature's Bounty Zinc Tablets Dietary Supplement $1.90 w/ S&amp;S</title>
@@ -681,19 +691,19 @@
     <rating>50</rating>
   </expiration>
   <expiration>
+    <title>RIDGID 18V MAX Battery Starter Kit: 2x 2Ah + 2x 4Ah + Dual Port Charger $159 + Free S&amp;H</title>
+    <expired>false</expired>
+    <rating>42</rating>
+  </expiration>
+  <expiration>
+    <title>Google Pixel Watch 2 GPS 41mm Smartwatch in Matte Black (No Wristband/Puck Only) $58 + Free S&amp;H w/ Amazon Prime</title>
+    <expired>false</expired>
+    <rating>88</rating>
+  </expiration>
+  <expiration>
     <title>Dollar General Stores: Last-Minute Stocking Gift Cards: H&amp;M, Chipotle, Taco Bell 10% Off &amp; More (Valid thru 12/26)</title>
     <expired>false</expired>
     <rating>50</rating>
-  </expiration>
-  <expiration>
-    <title>$50 Google Play eGift Card (Email Delivery) + $5 Target Promotional Gift Card $50</title>
-    <expired>false</expired>
-    <rating>34</rating>
-  </expiration>
-  <expiration>
-    <title>Superficial Adult Party Card Game 2 for $5</title>
-    <expired>false</expired>
-    <rating>41</rating>
   </expiration>
   <expiration>
     <title>Walgreens Photo Offer: 3.75"x5.75" Custom Bottle Photo Label $1.20 + Free Same-Day Pickup Only</title>
@@ -701,24 +711,9 @@
     <rating>71</rating>
   </expiration>
   <expiration>
-    <title>RIDGID 18V MAX Battery Starter Kit: 2x 2Ah + 2x 4Ah + Dual Port Charger $159 + Free S&amp;H</title>
-    <expired>false</expired>
-    <rating>42</rating>
-  </expiration>
-  <expiration>
-    <title>ORICO 7-in-1 GaN Power Strip w/ Flat Plug &amp; 3 USB Ports: 10' $11.05; 5' $9.75</title>
-    <expired>false</expired>
-    <rating>51</rating>
-  </expiration>
-  <expiration>
     <title>Hasbro Gaming The Game of Life: Super Mario Edition Board Game $12.60</title>
     <expired>false</expired>
     <rating>60</rating>
-  </expiration>
-  <expiration>
-    <title>Google Pixel Watch 2 GPS 41mm Smartwatch in Matte Black (No Wristband/Puck Only) $58 + Free S&amp;H w/ Amazon Prime</title>
-    <expired>false</expired>
-    <rating>86</rating>
   </expiration>
   <expiration>
     <title>Battlefield 6 (PS5 Digital Download) $17.50</title>
@@ -726,14 +721,9 @@
     <rating>71</rating>
   </expiration>
   <expiration>
-    <title>Costco Members: 5.64-Lbs. Optimum Nutrition Gold Whey Protein (Milk Chocolate) $68 or Less &amp; More + Free S&amp;H</title>
+    <title>Superficial Adult Party Card Game 2 for $5</title>
     <expired>false</expired>
-    <rating>153</rating>
-  </expiration>
-  <expiration>
-    <title>12-Ct Charmin Mega XL Toilet Paper Rolls (Ultra Strong/Soft) + Earn $25 WG Cash 3 for $51.75 + Free Pickup</title>
-    <expired>false</expired>
-    <rating>73</rating>
+    <rating>41</rating>
   </expiration>
   <expiration>
     <title>Logitech G F310 Wired USB PC Gamepad Controller $10 + Free S&amp;H</title>
@@ -741,9 +731,19 @@
     <rating>35</rating>
   </expiration>
   <expiration>
+    <title>ORICO 7-in-1 GaN Power Strip w/ Flat Plug &amp; 3 USB Ports: 10' $11.05; 5' $9.75</title>
+    <expired>false</expired>
+    <rating>51</rating>
+  </expiration>
+  <expiration>
     <title>The UploadVR Showcase Winter 2026 Humble Bundle (PCDD/Steam) $18</title>
     <expired>false</expired>
     <rating>45</rating>
+  </expiration>
+  <expiration>
+    <title>12-Ct Charmin Mega XL Toilet Paper Rolls (Ultra Strong/Soft) + Earn $25 WG Cash 3 for $51.75 + Free Pickup</title>
+    <expired>false</expired>
+    <rating>73</rating>
   </expiration>
   <expiration>
     <title>Women's Ozark Trail Asymmetrical Zip Hooded Rain Jacket in Black (various sizes) $13.90 + Free S&amp;H on $35+</title>
@@ -751,9 +751,14 @@
     <rating>28</rating>
   </expiration>
   <expiration>
-    <title>Portal 2 (PCDD/Steam) $2</title>
+    <title>25.9oz. Folgers Ground Medium Classic Roast Coffee $8 &amp; More + Free Pickup on Orders $10+</title>
     <expired>false</expired>
-    <rating>120</rating>
+    <rating>66</rating>
+  </expiration>
+  <expiration>
+    <title>$50 Starbucks eGift Card (Email Delivery) $45</title>
+    <expired>false</expired>
+    <rating>67</rating>
   </expiration>
   <expiration>
     <title>Control: Ultimate Edition (PCDD/Steam) $3.35</title>
@@ -761,24 +766,9 @@
     <rating>83</rating>
   </expiration>
   <expiration>
-    <title>25.9oz. Folgers Ground Medium Classic Roast Coffee $8 &amp; More + Free Pickup on Orders $10+</title>
-    <expired>false</expired>
-    <rating>65</rating>
-  </expiration>
-  <expiration>
     <title>Fanttik F2 Master Kit Mini Cordless Rotary Tool &amp; Precision Engraving Pen $30 + Free S&amp;H</title>
     <expired>false</expired>
     <rating>68</rating>
-  </expiration>
-  <expiration>
-    <title>Monopoly Deal NFL Edition Card Game $3.30</title>
-    <expired>false</expired>
-    <rating>56</rating>
-  </expiration>
-  <expiration>
-    <title>$50 Starbucks eGift Card (Email Delivery) $45</title>
-    <expired>false</expired>
-    <rating>65</rating>
   </expiration>
   <expiration>
     <title>CAP Barbell 1/2" High Density Exercise Yoga Mat w/ Strap (2 Colors) from $12</title>
@@ -786,14 +776,34 @@
     <rating>37</rating>
   </expiration>
   <expiration>
-    <title>20-Pc WORKPRO Steel Spring Clamp Set (15-Pc 3/4" + 5-Pc 1") $9</title>
+    <title>Portal 2 (PCDD/Steam) $2</title>
     <expired>false</expired>
-    <rating>40</rating>
+    <rating>120</rating>
   </expiration>
   <expiration>
-    <title>Boys' Baseball Hat (Avengers, Spiderman, or Disney Pixar Toy Story) $4 + Free Pickup</title>
+    <title>Costco Members: 5.64-Lbs. Optimum Nutrition Gold Whey Protein (Milk Chocolate) $68 or Less &amp; More + Free S&amp;H</title>
     <expired>false</expired>
-    <rating>33</rating>
+    <rating>153</rating>
+  </expiration>
+  <expiration>
+    <title>Monopoly Deal NFL Edition Card Game $3.30</title>
+    <expired>false</expired>
+    <rating>56</rating>
+  </expiration>
+  <expiration>
+    <title>21-Pc Leatherman Double-Ended Screwdriver Bit Kit $20</title>
+    <expired>false</expired>
+    <rating>42</rating>
+  </expiration>
+  <expiration>
+    <title>20-Pc WORKPRO Steel Spring Clamp Set (15-Pc 3/4" + 5-Pc 1") $9</title>
+    <expired>false</expired>
+    <rating>41</rating>
+  </expiration>
+  <expiration>
+    <title>Select Accts: 96-Ct TUMS Antacid Chewable Tablets (Fruit) $2.75 w/ S&amp;S</title>
+    <expired>false</expired>
+    <rating>49</rating>
   </expiration>
   <expiration>
     <title>10-Packs of Kayou KPop Demon Hunters Collectible Cards Collector Box $10 + Free S&amp;H</title>
@@ -801,19 +811,9 @@
     <rating>44</rating>
   </expiration>
   <expiration>
-    <title>Select Accts: 96-Ct TUMS Antacid Chewable Tablets (Fruit) $2.75 w/ S&amp;S</title>
+    <title>Boys' Baseball Hat (Avengers, Spiderman, or Disney Pixar Toy Story) $4 + Free Pickup</title>
     <expired>false</expired>
-    <rating>48</rating>
-  </expiration>
-  <expiration>
-    <title>10000mAh 30W wegear Dual USB-C Power Bank w/ Wall Plug &amp; Detachable USB-C Cable $22 + Free S&amp;H</title>
-    <expired>false</expired>
-    <rating>39</rating>
-  </expiration>
-  <expiration>
-    <title>12-Pk 10mL Gihen Aromatherapy Essential Oil Set (Various Scents) $6</title>
-    <expired>false</expired>
-    <rating>42</rating>
+    <rating>33</rating>
   </expiration>
   <expiration>
     <title>adidas Premise 2.0 Backpack (Desert Camo / Black) $14 + Free S&amp;H</title>
@@ -826,9 +826,9 @@
     <rating>44</rating>
   </expiration>
   <expiration>
-    <title>21-Pc Leatherman Double-Ended Screwdriver Bit Kit $20</title>
+    <title>10000mAh 30W wegear Dual USB-C Power Bank w/ Wall Plug &amp; Detachable USB-C Cable $22 + Free S&amp;H</title>
     <expired>false</expired>
-    <rating>42</rating>
+    <rating>39</rating>
   </expiration>
   <expiration>
     <title>19-Pc Husky 1/4", 3/8" &amp; 1/2" Drive Accessory Set $24.95 + Free S&amp;H</title>
@@ -836,9 +836,9 @@
     <rating>26</rating>
   </expiration>
   <expiration>
-    <title>35-Pc LEGO DC Batman: Bruce Wayne and the Batsuit Building Toy $3.50 + Free Pickup</title>
+    <title>12-Pk 10mL Gihen Aromatherapy Essential Oil Set (Various Scents) $6</title>
     <expired>false</expired>
-    <rating>57</rating>
+    <rating>42</rating>
   </expiration>
   <expiration>
     <title>Anvil Mini 6' SAE Tape Measure $1 + Free S&amp;H</title>
@@ -846,14 +846,19 @@
     <rating>49</rating>
   </expiration>
   <expiration>
-    <title>4-Pc National Tree Company Pre-Lit Christmas Decor w/ 2 3' Trees, Wreath &amp; Garland $50 + Free S&amp;H</title>
+    <title>Under Armour Men's UA Tech Golf Polo (Black/Graphite) $13.80</title>
     <expired>false</expired>
-    <rating>39</rating>
+    <rating>48</rating>
   </expiration>
   <expiration>
-    <title>Battlefield 6 (PS5) $20 + Free Pickup</title>
+    <title>4-Pc National Tree Company Pre-Lit Christmas Decor w/ 2 3' Trees, Wreath &amp; Garland $50 + Free S&amp;H</title>
     <expired>false</expired>
-    <rating>52</rating>
+    <rating>40</rating>
+  </expiration>
+  <expiration>
+    <title>35-Pc LEGO DC Batman: Bruce Wayne and the Batsuit Building Toy $3.50 + Free Pickup</title>
+    <expired>false</expired>
+    <rating>57</rating>
   </expiration>
   <expiration>
     <title>NOAH &amp; PAW 23" Small Donut Dog Bed w/ Memory Foam (Brown) $39 + Free S&amp;H</title>
@@ -861,19 +866,14 @@
     <rating>49</rating>
   </expiration>
   <expiration>
-    <title>30-Oz STANLEY Quencher H2.0 FlowState Stainless Steel Insulated Tumbler (various) $20</title>
+    <title>Battlefield 6 (PS5) $20 + Free Pickup</title>
     <expired>false</expired>
     <rating>52</rating>
   </expiration>
   <expiration>
-    <title>Under Armour Men's UA Tech Golf Polo (Black/Graphite) $13.80</title>
+    <title>30-Oz STANLEY Quencher H2.0 FlowState Stainless Steel Insulated Tumbler (various) $20</title>
     <expired>false</expired>
-    <rating>48</rating>
-  </expiration>
-  <expiration>
-    <title>OtterBox Samsung Galaxy S26 Ultra Defender Series Pro XT Case (Black) $15 + Free S&amp;H w/ Prime</title>
-    <expired>false</expired>
-    <rating>54</rating>
+    <rating>52</rating>
   </expiration>
   <expiration>
     <title>CVS Photo 50% Off Personalized Drinkware: 12-Oz Can Cooler $10, 11-Oz Mug $9 &amp; More + Free Pickup</title>
@@ -883,17 +883,17 @@
   <expiration>
     <title>Amazon: Select Products: Spend $30, Get $5 Amazon Credit</title>
     <expired>false</expired>
+    <rating>55</rating>
+  </expiration>
+  <expiration>
+    <title>OtterBox Samsung Galaxy S26 Ultra Defender Series Pro XT Case (Black) $15 + Free S&amp;H w/ Prime</title>
+    <expired>false</expired>
     <rating>54</rating>
   </expiration>
   <expiration>
     <title>Select Accs: 12-Pk 11-Oz Ensure Max Protein Nutrition Shake (Milk Chocolate) $15.40 w/ S&amp;S</title>
     <expired>false</expired>
     <rating>42</rating>
-  </expiration>
-  <expiration>
-    <title>Costco Members: Soundcore Space One Noise-Canceling Headphones $55 + Free S&amp;H</title>
-    <expired>false</expired>
-    <rating>49</rating>
   </expiration>
   <expiration>
     <title>adidas Men's Core Performance Primegreen Polo Shirt (Collegiate Royal) $15.20 + Free S&amp;H</title>
@@ -906,14 +906,29 @@
     <rating>27</rating>
   </expiration>
   <expiration>
-    <title>New AT&amp;T Customers: 256GB Apple iPhone 18 Pro Smartphone Free w/ New Line on Installment w/ Eligible Plan &amp; More + Free S&amp;H</title>
+    <title>Costco Members: Soundcore Space One Noise-Canceling Headphones $55 + Free S&amp;H</title>
     <expired>false</expired>
-    <rating>112</rating>
+    <rating>49</rating>
+  </expiration>
+  <expiration>
+    <title>DeWALT 20V Cordless Drill/Driver &amp; Impact Kit w/ 2x 2.0Ah Batteries $149 + Free S&amp;H</title>
+    <expired>false</expired>
+    <rating>44</rating>
   </expiration>
   <expiration>
     <title>Bosch 18V 4-Tool Brushless Combo Kit w/ Soft Case, 2x Batteries, &amp; Charger $249 + Free S&amp;H</title>
     <expired>false</expired>
     <rating>27</rating>
+  </expiration>
+  <expiration>
+    <title>adidas Men's Grand Court 3.0 Shoes (Charcoal/Black/Gum) $25.20</title>
+    <expired>false</expired>
+    <rating>48</rating>
+  </expiration>
+  <expiration>
+    <title>Select Costco Stores: 6-Qt Ninja Crispi Pro 6-in-1 Glass Countertop Air Fryer $200 (In-Store Only)</title>
+    <expired>false</expired>
+    <rating>49</rating>
   </expiration>
   <expiration>
     <title>Select Areas: 12-Pk 12-Oz Mountain Dew Baja Blast Cans 3 for $6.30 w/ S&amp;S</title>
@@ -926,29 +941,14 @@
     <rating>45</rating>
   </expiration>
   <expiration>
-    <title>Prime Members: Sony WH-1000XM4C Wireless Headphones + 10% Back w/ Prime Visa $168 + Free S&amp;H</title>
-    <expired>false</expired>
-    <rating>71</rating>
-  </expiration>
-  <expiration>
-    <title>adidas Men's Grand Court 3.0 Shoes (Charcoal/Black/Gum) $25.20</title>
-    <expired>false</expired>
-    <rating>48</rating>
-  </expiration>
-  <expiration>
-    <title>DeWALT 20V Cordless Drill/Driver &amp; Impact Kit w/ 2x 2.0Ah Batteries $149 + Free S&amp;H</title>
-    <expired>false</expired>
-    <rating>44</rating>
-  </expiration>
-  <expiration>
-    <title>Apple AirPods Max 2 Wireless Over-Ear Headphones (Various) $399 + Free S&amp;H</title>
-    <expired>false</expired>
-    <rating>305</rating>
-  </expiration>
-  <expiration>
     <title>27-Pc Kobalt Ratcheting Multi-bit Variety Pack Screwdriver Set $13 + Free S&amp;H</title>
     <expired>false</expired>
     <rating>41</rating>
+  </expiration>
+  <expiration>
+    <title>Prime Members: Sony WH-1000XM4C Wireless Headphones + 10% Back w/ Prime Visa $168 + Free S&amp;H</title>
+    <expired>false</expired>
+    <rating>71</rating>
   </expiration>
   <expiration>
     <title>36-Month Infimobile Prepaid Mobile Unlimited Talk &amp; Text + 20GB/Mo $250</title>
@@ -956,29 +956,9 @@
     <rating>145</rating>
   </expiration>
   <expiration>
-    <title>Select Costco Stores: 6-Qt Ninja Crispi Pro 6-in-1 Glass Countertop Air Fryer $200 (In-Store Only)</title>
-    <expired>false</expired>
-    <rating>49</rating>
-  </expiration>
-  <expiration>
-    <title>adidas Men's 3-Stripes Full-Zip Puffer Jacket $30 + Free S&amp;H</title>
-    <expired>false</expired>
-    <rating>31</rating>
-  </expiration>
-  <expiration>
-    <title>12-Pk 2-Oz Lenny &amp; Larry’s Protein Cookie (Snickerdoodle or Chocolate Chip) $7.80 w/ S&amp;S</title>
-    <expired>false</expired>
-    <rating>34</rating>
-  </expiration>
-  <expiration>
     <title>Select Accts: 12-Pk 16-Oz C4 Performance Zero Sugar Energy Drinks (Various) $14.10 w/ S&amp;S</title>
     <expired>false</expired>
-    <rating>85</rating>
-  </expiration>
-  <expiration>
-    <title>Bosch BSH Trim &amp; Laminate Router $79 + Free S&amp;H</title>
-    <expired>false</expired>
-    <rating>25</rating>
+    <rating>86</rating>
   </expiration>
   <expiration>
     <title>36-Month Infimobile Prepaid Mobile Unlimited Talk / Text + 10GB/mo $199</title>
@@ -986,9 +966,24 @@
     <rating>253</rating>
   </expiration>
   <expiration>
-    <title>Select Accounts: 90-Oz Lysol Laundry Sanitizer Liquid Detergent (Crisp Linen) $8.45 w/ S&amp;S</title>
+    <title>12-Pk 2-Oz Lenny &amp; Larry’s Protein Cookie (Snickerdoodle or Chocolate Chip) $7.80 w/ S&amp;S</title>
     <expired>false</expired>
-    <rating>32</rating>
+    <rating>34</rating>
+  </expiration>
+  <expiration>
+    <title>adidas Men's 3-Stripes Full-Zip Puffer Jacket $30 + Free S&amp;H</title>
+    <expired>false</expired>
+    <rating>31</rating>
+  </expiration>
+  <expiration>
+    <title>Apple AirPods Max 2 Wireless Over-Ear Headphones (Various) $399 + Free S&amp;H</title>
+    <expired>false</expired>
+    <rating>306</rating>
+  </expiration>
+  <expiration>
+    <title>Bosch BSH Trim &amp; Laminate Router $79 + Free S&amp;H</title>
+    <expired>false</expired>
+    <rating>25</rating>
   </expiration>
   <expiration>
     <title>Select Accounts: 6-Pk 10-Oz Stella &amp; Chewy's Wild Red Wet Dog Food $7.55 w/ S&amp;S</title>
@@ -996,14 +991,19 @@
     <rating>27</rating>
   </expiration>
   <expiration>
-    <title>Farberware 0.7-Cu. Ft. 700W Microwave Oven (Stainless Steel) + $10 Kohl's Cash $52.50 + Free S&amp;H</title>
-    <expired>false</expired>
-    <rating>70</rating>
-  </expiration>
-  <expiration>
     <title>42mm Citizen Men's Eco-Drive Sport Super Titanium Analog Watch (Blue Dial) $299 + Free S&amp;H</title>
     <expired>false</expired>
     <rating>36</rating>
+  </expiration>
+  <expiration>
+    <title>Farberware 0.7-Cu. Ft. 700W Microwave Oven (Stainless Steel) + $10 Kohl's Cash $52.50 + Free S&amp;H</title>
+    <expired>false</expired>
+    <rating>71</rating>
+  </expiration>
+  <expiration>
+    <title>New AT&amp;T Customers: 256GB Apple iPhone 18 Pro Smartphone Free w/ New Line on Installment w/ Eligible Plan &amp; More + Free S&amp;H</title>
+    <expired>false</expired>
+    <rating>112</rating>
   </expiration>
   <expiration>
     <title>FunWater 11' Inflatable Stand Up Paddle Board w/ Accessories (Pink Turtle) $71 + Free S&amp;H</title>
@@ -1011,29 +1011,14 @@
     <rating>106</rating>
   </expiration>
   <expiration>
-    <title>LEXIVON 2-IN-1 Laser &amp; Tape Measure (Tape 16', Laser 130') $29.90 + Free S&amp;H</title>
+    <title>2-pk 45W wegear Nano Foldable USB-C Wall Charger (Black or White) $12</title>
     <expired>false</expired>
-    <rating>151</rating>
+    <rating>108</rating>
   </expiration>
   <expiration>
-    <title>1TB Sandisk USB 3.2 Gen 2 Portable Solid State Drive $109 + Free S&amp;H</title>
+    <title>Select Accounts: 90-Oz Lysol Laundry Sanitizer Liquid Detergent (Crisp Linen) $8.45 w/ S&amp;S</title>
     <expired>false</expired>
-    <rating>46</rating>
-  </expiration>
-  <expiration>
-    <title>Linkin Park "Meteora" (Vinyl + MP3 Album) $17.25</title>
-    <expired>false</expired>
-    <rating>50</rating>
-  </expiration>
-  <expiration>
-    <title>Botslab G300H Plus 4K/1080P Dual Dash Cam w/ STARVIS 2 $85.50 + Free S&amp;H</title>
-    <expired>false</expired>
-    <rating>75</rating>
-  </expiration>
-  <expiration>
-    <title>Pokemon: Legends: Z-A (Nintendo Switch) $30</title>
-    <expired>false</expired>
-    <rating>46</rating>
+    <rating>32</rating>
   </expiration>
   <expiration>
     <title>adidas Men's Galaxy 7 Running Shoes (5 Colors) from $20 + Free S&amp;H</title>
@@ -1041,14 +1026,9 @@
     <rating>56</rating>
   </expiration>
   <expiration>
-    <title>7.5' National Tree Company Dunhill Fir Unlit Artificial Christmas Tree w/ Stand $85 + Free S&amp;H</title>
+    <title>Linkin Park "Meteora" (Vinyl + MP3 Album) $17.25</title>
     <expired>false</expired>
-    <rating>52</rating>
-  </expiration>
-  <expiration>
-    <title>Select Accts: 3.3-Oz OGX Renewing + Argan Oil of Morocco Penetrating Oil Hair $3.45 w/ S&amp;S</title>
-    <expired>false</expired>
-    <rating>34</rating>
+    <rating>50</rating>
   </expiration>
   <expiration>
     <title>2-Pk 18-Oz Clorox Fraganzia In-Wash Scent Booster Crystals (Cedarwood &amp; Sage) $3.80 w/ S&amp;S</title>
@@ -1056,9 +1036,14 @@
     <rating>38</rating>
   </expiration>
   <expiration>
-    <title>14" ASUS ZenBook A14 Laptop: FHD+ OLED, Snapdragon X2 Elite X2E-88-100, 16GB, 512GB $800 + Free S&amp;H</title>
+    <title>1TB Sandisk USB 3.2 Gen 2 Portable Solid State Drive $109 + Free S&amp;H</title>
     <expired>false</expired>
-    <rating>32</rating>
+    <rating>47</rating>
+  </expiration>
+  <expiration>
+    <title>LEXIVON 2-IN-1 Laser &amp; Tape Measure (Tape 16', Laser 130') $29.90 + Free S&amp;H</title>
+    <expired>false</expired>
+    <rating>151</rating>
   </expiration>
   <expiration>
     <title>1410-Pc LEGO Technic 2 Fast 2 Furious Nissan Skyline GT-R (R34) Car (42210) $112 + Free S&amp;H</title>
@@ -1066,14 +1051,24 @@
     <rating>97</rating>
   </expiration>
   <expiration>
-    <title>Select Accs: 12-Pk 16.9-Oz Protein2o Whey Protein Isolate Infused Water (Variety Pack) $14.30 w/ S&amp;S</title>
+    <title>7.5' National Tree Company Dunhill Fir Unlit Artificial Christmas Tree w/ Stand $85 + Free S&amp;H</title>
     <expired>false</expired>
-    <rating>24</rating>
+    <rating>54</rating>
   </expiration>
   <expiration>
-    <title>171-Pc LEGO Botanicals Cosmos Flowers Building Set (11514) $7.50</title>
+    <title>14" ASUS ZenBook A14 Laptop: FHD+ OLED, Snapdragon X2 Elite X2E-88-100, 16GB, 512GB $800 + Free S&amp;H</title>
     <expired>false</expired>
-    <rating>82</rating>
+    <rating>32</rating>
+  </expiration>
+  <expiration>
+    <title>Pokemon: Legends: Z-A (Nintendo Switch) $30</title>
+    <expired>false</expired>
+    <rating>46</rating>
+  </expiration>
+  <expiration>
+    <title>Botslab G300H Plus 4K/1080P Dual Dash Cam w/ STARVIS 2 $85.50 + Free S&amp;H</title>
+    <expired>false</expired>
+    <rating>75</rating>
   </expiration>
   <expiration>
     <title>85" TCL S4CF 4K UHD LED Smart Fire TV (2026) $550 + Free S&amp;H</title>
@@ -1081,14 +1076,9 @@
     <rating>41</rating>
   </expiration>
   <expiration>
-    <title>16-Oz Nice! Roasted Peanuts $1.60 + Free Pickup on $10+</title>
+    <title>Select Accs: 12-Pk 16.9-Oz Protein2o Whey Protein Isolate Infused Water (Variety Pack) $14.30 w/ S&amp;S</title>
     <expired>false</expired>
-    <rating>75</rating>
-  </expiration>
-  <expiration>
-    <title>2-pk 45W wegear Nano Foldable USB-C Wall Charger (Black or White) $12</title>
-    <expired>false</expired>
-    <rating>108</rating>
+    <rating>24</rating>
   </expiration>
   <expiration>
     <title>68-Pc LEGO Star Wars TIE Advanced Building Set (30727) $3.50 + Free Pickup</title>
@@ -1096,9 +1086,9 @@
     <rating>36</rating>
   </expiration>
   <expiration>
-    <title>8-Port 252W Sabrent Voltik USB-A &amp; USB-C PD 3.0 Charging Station $60 + Free S&amp;H</title>
+    <title>16-Oz Nice! Roasted Peanuts $1.60 + Free Pickup on $10+</title>
     <expired>false</expired>
-    <rating>376</rating>
+    <rating>75</rating>
   </expiration>
   <expiration>
     <title>11' FunWater Inflatable Stand Up Paddle Board w/ Paddle, Pump &amp; Accessories $74 &amp; More + Free S&amp;H</title>
@@ -1106,24 +1096,24 @@
     <rating>126</rating>
   </expiration>
   <expiration>
+    <title>171-Pc LEGO Botanicals Cosmos Flowers Building Set (11514) $7.50</title>
+    <expired>false</expired>
+    <rating>82</rating>
+  </expiration>
+  <expiration>
     <title>Limited Locations: 13.6" Apple MacBook Air Laptop: M5 Chip, 32GB, 1TB + 3-Yr AppleCare+ $1487 + Free S&amp;H</title>
     <expired>false</expired>
     <rating>58</rating>
   </expiration>
   <expiration>
-    <title>GXCROR Touchscreen Windproof Running Gloves w/ Fleece Lining $6.50</title>
+    <title>8-Port 252W Sabrent Voltik USB-A &amp; USB-C PD 3.0 Charging Station $60 + Free S&amp;H</title>
     <expired>false</expired>
-    <rating>49</rating>
+    <rating>376</rating>
   </expiration>
   <expiration>
-    <title>Metroid Prime 4: Beyond (Nintendo Switch) $30 + Free Pickup</title>
+    <title>Select Accts: 3.3-Oz OGX Renewing + Argan Oil of Morocco Penetrating Oil Hair $3.45 w/ S&amp;S</title>
     <expired>false</expired>
-    <rating>63</rating>
-  </expiration>
-  <expiration>
-    <title>The Legend of Zelda: Ocarina of Time (Switch 2) $60 + Free S&amp;H</title>
-    <expired>false</expired>
-    <rating>62</rating>
+    <rating>34</rating>
   </expiration>
   <expiration>
     <title>Minikey Smart Solar Bird Feeder w/ 3K HD AI Camera $35.70 + Free S&amp;H</title>
@@ -1136,9 +1126,14 @@
     <rating>52</rating>
   </expiration>
   <expiration>
-    <title>1125-Pc LEGO Ideas Gremlins: Gizmo Building Set $66 + Free S&amp;H</title>
+    <title>Metroid Prime 4: Beyond (Nintendo Switch) $30 + Free Pickup</title>
     <expired>false</expired>
-    <rating>79</rating>
+    <rating>63</rating>
+  </expiration>
+  <expiration>
+    <title>The Legend of Zelda: Ocarina of Time (Switch 2) $60 + Free S&amp;H</title>
+    <expired>false</expired>
+    <rating>62</rating>
   </expiration>
   <expiration>
     <title>4-Pk 1kg SUNLU PETG 1.75mm 3D Printer Filament (Grey/Midnight/Magenta/Vivid Yellow) $34</title>
@@ -1146,12 +1141,12 @@
     <rating>40</rating>
   </expiration>
   <expiration>
-    <title>1924-Pc LEGO Jurassic World: Jurassic Park Jeep Wrangler $120 + Free S&amp;H</title>
+    <title>GXCROR Touchscreen Windproof Running Gloves w/ Fleece Lining $6.50</title>
     <expired>false</expired>
-    <rating>93</rating>
+    <rating>51</rating>
   </expiration>
   <expiration>
-    <title>30" National Tree Company Pre-Lit Crestwood Spruce Artificial Christmas Wreath $30</title>
+    <title>1125-Pc LEGO Ideas Gremlins: Gizmo Building Set $66 + Free S&amp;H</title>
     <expired>false</expired>
     <rating>79</rating>
   </expiration>
@@ -1161,14 +1156,9 @@
     <rating>65</rating>
   </expiration>
   <expiration>
-    <title>12-Pk 3-Oz Nerds Gummy Clusters Candy (Rainbow) $9 w/ S&amp;S</title>
-    <expired>false</expired>
-    <rating>55</rating>
-  </expiration>
-  <expiration>
-    <title>AMD Ryzen 7 9800X3D CPU + MSI MAG X870E Max WiFi Mobo + MSI 240mm AIO CPU Cooler $513 + Free S&amp;H</title>
-    <expired>false</expired>
-    <rating>55</rating>
+    <title>1924-Pc LEGO Jurassic World: Jurassic Park Jeep Wrangler $120 + Free S&amp;H</title>
+    <expired>true</expired>
+    <rating>93</rating>
   </expiration>
   <expiration>
     <title>4.2-Oz Jean Paul Gaultier Le Male in Blue Limited Edition Eau de Parfum $69.60 + Free S&amp;H</title>
@@ -1176,9 +1166,14 @@
     <rating>67</rating>
   </expiration>
   <expiration>
-    <title>45-Lb INTRTLOCKINGING TILES 2" Olympic Bumper Weight Plates (Pair) $61.60 + Free S&amp;H</title>
+    <title>AMD Ryzen 7 9800X3D CPU + MSI MAG X870E Max WiFi Mobo + MSI 240mm AIO CPU Cooler $513 + Free S&amp;H</title>
     <expired>false</expired>
-    <rating>70</rating>
+    <rating>55</rating>
+  </expiration>
+  <expiration>
+    <title>30" National Tree Company Pre-Lit Crestwood Spruce Artificial Christmas Wreath $30</title>
+    <expired>false</expired>
+    <rating>81</rating>
   </expiration>
   <expiration>
     <title>Select Samsung EPP/EDU: 1TB Galaxy S26 Ultra Unlocked Smartphone + $300 Credit $845 + Free S&amp;H</title>
@@ -1186,19 +1181,14 @@
     <rating>607</rating>
   </expiration>
   <expiration>
+    <title>12-Pk 3-Oz Nerds Gummy Clusters Candy (Rainbow) $9 w/ S&amp;S</title>
+    <expired>false</expired>
+    <rating>56</rating>
+  </expiration>
+  <expiration>
     <title>SIHOO B100 Mesh Ergonomic Office Chair w/ Adaptive Lumbar Support (2 Colors) $120 + Free S&amp;H</title>
     <expired>false</expired>
     <rating>299</rating>
-  </expiration>
-  <expiration>
-    <title>Pokémon Legends: Z-A (Switch) $30 + Free Pickup</title>
-    <expired>false</expired>
-    <rating>85</rating>
-  </expiration>
-  <expiration>
-    <title>Great Clips Haircut Coupon (Participating U.S. Stores) $5 Off (Use Within 2 Weeks)</title>
-    <expired>false</expired>
-    <rating>153</rating>
   </expiration>
   <expiration>
     <title>CRAFTSMAN Essential 33.66" W x 28.9" H Metal Saw Horse (1000-Lbs Capacity/Pair) $17 + Free S&amp;H</title>
@@ -1206,9 +1196,29 @@
     <rating>65</rating>
   </expiration>
   <expiration>
+    <title>45-Lb INTRTLOCKINGING TILES 2" Olympic Bumper Weight Plates (Pair) $61.60 + Free S&amp;H</title>
+    <expired>true</expired>
+    <rating>70</rating>
+  </expiration>
+  <expiration>
+    <title>Costway Narrow Bathroom Storage Cabinet (2 Colors, 7" Wide) from $44.50 + Free S&amp;H</title>
+    <expired>false</expired>
+    <rating>67</rating>
+  </expiration>
+  <expiration>
     <title>$50 Uber/Uber Eats eGift Card or Singing eGift Card (Digital Delivery) $42.50</title>
     <expired>false</expired>
     <rating>62</rating>
+  </expiration>
+  <expiration>
+    <title>Pokémon Legends: Z-A (Switch) $30 + Free Pickup</title>
+    <expired>false</expired>
+    <rating>85</rating>
+  </expiration>
+  <expiration>
+    <title>Select Accounts: 72-Ct TUMS Ultra Strength Antacid Chewable Tablets $2.85 w/ S&amp;S</title>
+    <expired>false</expired>
+    <rating>77</rating>
   </expiration>
   <expiration>
     <title>Logitech K400 Plus Wireless Touch TV Keyboard for PC-Connected TV $25</title>
@@ -1216,29 +1226,9 @@
     <rating>86</rating>
   </expiration>
   <expiration>
-    <title>Costway Narrow Bathroom Storage Cabinet (2 Colors, 7" Wide) from $44.50 + Free S&amp;H</title>
+    <title>Great Clips Haircut Coupon (Participating U.S. Stores) $5 Off (Use Within 2 Weeks)</title>
     <expired>false</expired>
-    <rating>66</rating>
-  </expiration>
-  <expiration>
-    <title>Select Accounts: 72-Ct TUMS Ultra Strength Antacid Chewable Tablets $2.85 w/ S&amp;S</title>
-    <expired>false</expired>
-    <rating>76</rating>
-  </expiration>
-  <expiration>
-    <title>Final Fantasy VII Rebirth (PS5 Digital Download) $7.50</title>
-    <expired>false</expired>
-    <rating>80</rating>
-  </expiration>
-  <expiration>
-    <title>Mass Effect Legendary Edition (PS4 Digital Download) $6</title>
-    <expired>false</expired>
-    <rating>105</rating>
-  </expiration>
-  <expiration>
-    <title>Hyrule Warriors: Age of Imprisonment (Switch 2) $35</title>
-    <expired>false</expired>
-    <rating>168</rating>
+    <rating>154</rating>
   </expiration>
   <expiration>
     <title>American Pie 4-Movie Collection (Unrated, Blu-ray) $11</title>
@@ -1246,14 +1236,14 @@
     <rating>41</rating>
   </expiration>
   <expiration>
-    <title>6' National Tree Company Flocked Acacia Slim Christmas Tree w/ 250 Clear Lights $39.40 + Free S&amp;H</title>
+    <title>Hyrule Warriors: Age of Imprisonment (Switch 2) $35</title>
     <expired>false</expired>
-    <rating>28</rating>
+    <rating>168</rating>
   </expiration>
   <expiration>
-    <title>Disney Marvel Spider-Man Toddler Clogs (4 Colors) $7</title>
+    <title>Mass Effect Legendary Edition (PS4 Digital Download) $6</title>
     <expired>false</expired>
-    <rating>61</rating>
+    <rating>105</rating>
   </expiration>
   <expiration>
     <title>2-Pk 9-Oz Old El Paso Taco Sauce (Creamy Queso) $3.80 w/ S&amp;S</title>
@@ -1266,9 +1256,29 @@
     <rating>49</rating>
   </expiration>
   <expiration>
+    <title>Final Fantasy VII Rebirth (PS5 Digital Download) $7.50</title>
+    <expired>false</expired>
+    <rating>80</rating>
+  </expiration>
+  <expiration>
+    <title>Disney Marvel Spider-Man Toddler Clogs (4 Colors) $7</title>
+    <expired>false</expired>
+    <rating>61</rating>
+  </expiration>
+  <expiration>
+    <title>Half-Life: Alyx (PC VR Digital Download) $15</title>
+    <expired>false</expired>
+    <rating>73</rating>
+  </expiration>
+  <expiration>
     <title>Tomb Raider: Definitive Survivor Trilogy (PS4 Digital Download) $5</title>
     <expired>false</expired>
     <rating>75</rating>
+  </expiration>
+  <expiration>
+    <title>6' National Tree Company Flocked Acacia Slim Christmas Tree w/ 250 Clear Lights $39.40 + Free S&amp;H</title>
+    <expired>false</expired>
+    <rating>28</rating>
   </expiration>
   <expiration>
     <title>The Legend of Zelda: Ocarina of Time (Switch 2 Digital Code) $55</title>
@@ -1281,9 +1291,9 @@
     <rating>60</rating>
   </expiration>
   <expiration>
-    <title>Energy Connoisseur Speakers: 2x CF-30 Floors + CC-5 Center + 2x CB-5 Bookshelf $219 + Free S&amp;H</title>
+    <title>20-Film The Chow Yun-Fat Collection (Digital 4K UHD/HD) $20</title>
     <expired>false</expired>
-    <rating>33</rating>
+    <rating>85</rating>
   </expiration>
   <expiration>
     <title>The Walking Dead: The Telltale Definitive Series (PC Digital Download) $5</title>
@@ -1291,24 +1301,19 @@
     <rating>94</rating>
   </expiration>
   <expiration>
-    <title>20-Film The Chow Yun-Fat Collection (Digital 4K UHD/HD) $20</title>
+    <title>Energy Connoisseur Speakers: 2x CF-30 Floors + CC-5 Center + 2x CB-5 Bookshelf $219 + Free S&amp;H</title>
     <expired>false</expired>
-    <rating>85</rating>
+    <rating>33</rating>
   </expiration>
   <expiration>
-    <title>Half-Life: Alyx (PC VR Digital Download) $15</title>
+    <title>Sanrio Hello Kitty &amp; Friends Kids’ Faux Leather Mini Shoulder Bag (Light Blue) $7 &amp; More + Free Pickup</title>
     <expired>false</expired>
-    <rating>73</rating>
+    <rating>30</rating>
   </expiration>
   <expiration>
     <title>CXK Bone Conduction Bluetooth Headphones w/ Mic (Black) $20 + Free S&amp;H</title>
     <expired>false</expired>
     <rating>58</rating>
-  </expiration>
-  <expiration>
-    <title>4.5' National Tree Company Pre-Lit Dunhill Fir Artificial Christmas Tree $38.80 + Free S&amp;H</title>
-    <expired>false</expired>
-    <rating>44</rating>
   </expiration>
   <expiration>
     <title>6-Ct 22-Oz Spray N' Wash Laundry Stain Remover Spray Bottles $8.65 w/ S&amp;S</title>
@@ -1321,9 +1326,9 @@
     <rating>45</rating>
   </expiration>
   <expiration>
-    <title>Sanrio Hello Kitty &amp; Friends Kids’ Faux Leather Mini Shoulder Bag (Light Blue) $7 &amp; More + Free Pickup</title>
+    <title>4.5' National Tree Company Pre-Lit Dunhill Fir Artificial Christmas Tree $38.80 + Free S&amp;H</title>
     <expired>false</expired>
-    <rating>30</rating>
+    <rating>44</rating>
   </expiration>
   <expiration>
     <title>3-Pk Spyder Black Series 12" Bi-metal 10/14 TPI Recip Saw Blades $4 + Free S&amp;H</title>
@@ -1336,39 +1341,14 @@
     <rating>108</rating>
   </expiration>
   <expiration>
-    <title>3.3-Oz OGX Renewing + Argan Oil of Morocco Extra Penetrating Oil Hair Treatment $3.45 w/ S&amp;S</title>
-    <expired>false</expired>
-    <rating>43</rating>
-  </expiration>
-  <expiration>
     <title>Dr. Seuss The Grinch Boys' Hooded One-Piece Blanket Sleeper $8</title>
     <expired>false</expired>
-    <rating>51</rating>
+    <rating>52</rating>
   </expiration>
   <expiration>
     <title>Husky 25dB NRR Rechargeable Bluetooth Active Hearing Protection Earmuffs $29.95 + Free S&amp;H</title>
     <expired>false</expired>
     <rating>44</rating>
-  </expiration>
-  <expiration>
-    <title>24-Pk 5.1-Oz Fever-Tree Tonic Water Mixer w/ Real Quinine $10.70 w/ S&amp;S</title>
-    <expired>false</expired>
-    <rating>43</rating>
-  </expiration>
-  <expiration>
-    <title>Energy Speakers: 2x CF-70 Floors + CC-10 Center + 2x CB-20 Books + C10 Sub $349 + Free S&amp;H</title>
-    <expired>false</expired>
-    <rating>47</rating>
-  </expiration>
-  <expiration>
-    <title>Sam's Club Members: Magic The Gathering: Marvel Superheroes Assemble &amp; Play Box $17.90 + Free S&amp;H on $50+ w/ Plus</title>
-    <expired>false</expired>
-    <rating>42</rating>
-  </expiration>
-  <expiration>
-    <title>Menards: Michelin Pro Plus Silicone 26" &amp; 22" Windshield Wiper Blades $5 &amp; More + Free Pickup</title>
-    <expired>false</expired>
-    <rating>71</rating>
   </expiration>
   <expiration>
     <title>Shark PowerDetect Speed Cordless Vacuum w/ HEPA Filtration &amp; Up to 60-Min Runtime $200 + Free S&amp;H</title>
@@ -1381,14 +1361,24 @@
     <rating>40</rating>
   </expiration>
   <expiration>
+    <title>Sam's Club Members: Magic The Gathering: Marvel Superheroes Assemble &amp; Play Box $17.90 + Free S&amp;H on $50+ w/ Plus</title>
+    <expired>false</expired>
+    <rating>42</rating>
+  </expiration>
+  <expiration>
     <title>Klein Tools KNECT 16-in-1 Impact-Rated Hybrid Screwdriver $20</title>
     <expired>false</expired>
     <rating>66</rating>
   </expiration>
   <expiration>
-    <title>3-Pk Spyder Black Series 12" Bi-metal 6 TPI Wood/Nail Recip Saw Blades $4 + Free S&amp;H</title>
+    <title>Energy Speakers: 2x CF-70 Floors + CC-10 Center + 2x CB-20 Books + C10 Sub $349 + Free S&amp;H</title>
     <expired>false</expired>
-    <rating>62</rating>
+    <rating>47</rating>
+  </expiration>
+  <expiration>
+    <title>24-Pk 5.1-Oz Fever-Tree Tonic Water Mixer w/ Real Quinine $10.70 w/ S&amp;S</title>
+    <expired>false</expired>
+    <rating>44</rating>
   </expiration>
   <expiration>
     <title>52" Craftsman 2000 Series 8-Drawer Steel Tool Chest (Red or Black) $299 + Free Pickup</title>
@@ -1396,9 +1386,14 @@
     <rating>38</rating>
   </expiration>
   <expiration>
-    <title>Select Accts: 12-Oz Cholula Cooking &amp; Simmer Sauce (Birria) $2.15 w/ S&amp;S</title>
+    <title>Menards: Michelin Pro Plus Silicone 26" &amp; 22" Windshield Wiper Blades $5 &amp; More + Free Pickup</title>
     <expired>false</expired>
-    <rating>46</rating>
+    <rating>72</rating>
+  </expiration>
+  <expiration>
+    <title>3-Pk Spyder Black Series 12" Bi-metal 6 TPI Wood/Nail Recip Saw Blades $4 + Free S&amp;H</title>
+    <expired>false</expired>
+    <rating>62</rating>
   </expiration>
   <expiration>
     <title>adidas Men's Victory 5 Bucket Hat (White / Dark Blue / Scarlet) $9.80 + Free S&amp;H</title>
@@ -1406,34 +1401,24 @@
     <rating>57</rating>
   </expiration>
   <expiration>
-    <title>Raidou Remastered: The Mystery of the Soulless Army (Nintendo Switch) $20</title>
+    <title>14-Oz HAPPY NUTS Men's Body Wash (various) from $13.50 w/ S&amp;S</title>
     <expired>false</expired>
-    <rating>31</rating>
+    <rating>246</rating>
   </expiration>
   <expiration>
-    <title>140W 3-Port TALIX 20000mAh Laptop Power Bank w/ Built-In USB-C Cable $30 + Free S&amp;H</title>
+    <title>3.3-Oz OGX Renewing + Argan Oil of Morocco Extra Penetrating Oil Hair Treatment $3.45 w/ S&amp;S</title>
     <expired>false</expired>
-    <rating>597</rating>
+    <rating>43</rating>
   </expiration>
   <expiration>
     <title>Select Best Buy Gamers Accounts: 1-Year My Best Buy Plus Membership Free</title>
     <expired>false</expired>
-    <rating>245</rating>
+    <rating>246</rating>
   </expiration>
   <expiration>
-    <title>Fanttik D2 Pocket Green Laser Level w/ Magnetic Bracket $28</title>
+    <title>Raidou Remastered: The Mystery of the Soulless Army (Nintendo Switch) $20</title>
     <expired>false</expired>
-    <rating>414</rating>
-  </expiration>
-  <expiration>
-    <title>Bosch 4-Volt 1/4" PSR Select Cordless Electric Screwdriver $25 + Free S&amp;H</title>
-    <expired>false</expired>
-    <rating>82</rating>
-  </expiration>
-  <expiration>
-    <title>14-Oz HAPPY NUTS Men's Body Wash (various) from $13.50 w/ S&amp;S</title>
-    <expired>false</expired>
-    <rating>245</rating>
+    <rating>31</rating>
   </expiration>
   <expiration>
     <title>National Geographic Light-Up Dinosaur Terrarium Kit w/ Real Plants &amp; Gemstones $21</title>
@@ -1441,14 +1426,34 @@
     <rating>63</rating>
   </expiration>
   <expiration>
-    <title>Minecraft: Java &amp; Bedrock Editions (PC Digital): Standard Edition $22.50 &amp; More</title>
+    <title>140W 3-Port TALIX 20000mAh Laptop Power Bank w/ Built-In USB-C Cable $30 + Free S&amp;H</title>
     <expired>false</expired>
-    <rating>42</rating>
+    <rating>597</rating>
+  </expiration>
+  <expiration>
+    <title>Select Accts: 12-Oz Cholula Cooking &amp; Simmer Sauce (Birria) $2.15 w/ S&amp;S</title>
+    <expired>false</expired>
+    <rating>46</rating>
+  </expiration>
+  <expiration>
+    <title>Fanttik D2 Pocket Green Laser Level w/ Magnetic Bracket $28</title>
+    <expired>false</expired>
+    <rating>414</rating>
   </expiration>
   <expiration>
     <title>AllevaRed Pro Light Therapy Belt (Black) $110 + Free S&amp;H</title>
     <expired>false</expired>
     <rating>37</rating>
+  </expiration>
+  <expiration>
+    <title>Bosch 4-Volt 1/4" PSR Select Cordless Electric Screwdriver $25 + Free S&amp;H</title>
+    <expired>false</expired>
+    <rating>82</rating>
+  </expiration>
+  <expiration>
+    <title>Minecraft: Java &amp; Bedrock Editions (PC Digital): Standard Edition $22.50 &amp; More</title>
+    <expired>false</expired>
+    <rating>42</rating>
   </expiration>
   <expiration>
     <title>100-Pc 1/4" DEWALT Elite Series Impact Driver Bit Set $31.50 w/ Subscription + Free S&amp;H</title>
